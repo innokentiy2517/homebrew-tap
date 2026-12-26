@@ -8,7 +8,7 @@ cask "elementshot" do
   homepage "https://github.com/innokentiy2517/ElementShot"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "ElementShot.app"
 
@@ -19,7 +19,7 @@ cask "elementshot" do
 
   caveats <<~EOS
     ElementShot is ad-hoc signed and has not been notarized by Apple.
-    Review the release and first-launch instructions at:
+    Review the release and first-launch instructions at
       https://github.com/innokentiy2517/ElementShot#first-capture
   EOS
 end
